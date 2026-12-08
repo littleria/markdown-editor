@@ -82,3 +82,7 @@ Personal development log — notes, findings, and ongoing work.
 
 ## 2026-11-25
 - Fixed minor edge case in input handling
+
+## 2026-12-09
+- Fixed minor edge case in input handling
+- Improved log message formatting

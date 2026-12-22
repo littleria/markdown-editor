@@ -94,3 +94,8 @@ Personal development log — notes, findings, and ongoing work.
 ## 2026-12-23
 - Resolved deprecation warnings
 - Wrote notes on upcoming feature design
+
+## 2026-12-23
+- Ran linter, applied auto-fixes
+- Investigated performance bottleneck, noted findings
+- Updated .gitignore to exclude build artifacts

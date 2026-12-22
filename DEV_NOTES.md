@@ -86,3 +86,7 @@ Personal development log — notes, findings, and ongoing work.
 ## 2026-12-09
 - Fixed minor edge case in input handling
 - Improved log message formatting
+
+## 2026-12-23
+- Added basic usage examples to README
+- Tested build on clean environment
